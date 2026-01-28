@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Priyanka & Ankit Wedding Invite</title>
+    <link rel="icon" type="image/png" href="public/images/rings.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Gilda+Display&family=Source+Sans+3:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Tap to open overlay -->
+    <div class="overlay" id="overlay" aria-hidden="false">
+      <div class="overlay-bg">
+        <div class="overlay-half top" aria-hidden="true"></div>
+        <div class="overlay-half bottom" aria-hidden="true"></div>
+      </div>
+      <div class="overlay-center" id="envelope">
+        <div class="seal-top">A Special Day Awaits</div>
+        <div class="seal-icon" aria-hidden="true">
+          <img src="public/images/rings.png" alt="" />
+          <!-- Replace rings.png in public/images/ to change ring icon -->
+        </div>
+        <button class="open-btn" id="openBtn" aria-label="Tap to open">
+          Tap to Open
+        </button>
+        <div class="seal-bottom">Bless us with your presence</div>
+      </div>
+    </div>
+
+    <header class="hero" data-animate="fade-up">
+      <div class="hero-frame">
+        <p class="hero-tag">With the blessings of our families</p>
+        <div class="hero-emblem" aria-hidden="true">
+          <img src="public/images/rings.png" alt="" />
+          <!-- Replace rings.png in public/images/ to change ring icon -->
+        </div>
+        <h1 class="hero-title">Priyanka &amp; Ankit</h1>
+        <p class="hero-sub">Invite you to celebrate their wedding</p>
+        <p class="hero-note">Join us as we begin a beautiful forever</p>
+        <img
+          class="hero-image"
+          src="public/images/main_priKit.jpeg"
+          alt="Couple illustration"
+        />
+        <!-- Replace hero.svg with your main hero image in public/images/ -->
+        <div class="hero-hashtag">#PRIKIT</div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section invite-note" data-animate="fade-up">
+        <h2>Two Hearts, One Journey</h2>
+        <p>
+          With grateful hearts, we invite you to share in the joy of our
+          children’s wedding. Your love and blessings will make our celebration
+          complete.
+        </p>
+        <!-- Edit invitation text here -->
+      </section>
+
+      <section class="section countdown" data-animate="zoom-in">
+        <h2>The Wait Is Over, The Countdown Begins</h2>
+        <div class="countdown-box">
+          <div class="countdown-number" id="countdownDays">17</div>
+          <div class="countdown-label">Days To Go</div>
+          <div class="countdown-time" id="countdownTime">000 : 00 : 00</div>
+        </div>
+        <p class="countdown-date">Wedding Day: 06 February 2026</p>
+        <!-- Change wedding date in script.js and update this line -->
+      </section>
+
+      <section class="section couple">
+        <div class="couple-card" data-animate="fade-left">
+          <img src="public/images/pri_fg.png" alt="Bride" />
+          <!-- Replace bride.svg with bride photo in public/images/ -->
+          <h3>Priyanka</h3>
+          <p>(D/O Shyamshankar &amp; Sharmila)</p>
+        </div>
+        <div class="ampersand" data-animate="fade-up">&amp;</div>
+        <div class="couple-card" data-animate="fade-right">
+          <img src="public/images/main_kit.jpeg" alt="Groom" />
+          <!-- Replace groom.svg with groom photo in public/images/ -->
+          <h3>Ankit</h3>
+          <p>(S/O Ashok &amp; Bina)</p>
+        </div>
+      </section>
+
+      <section class="section events" data-animate="fade-up">
+        <h2>Bless Us With Your Presence</h2>
+        <div class="event-grid">
+          <article class="event-card" data-animate="fade-up">
+            <h3>Haldi</h3>
+            <div class="event-date">04 February 2026</div>
+            <div class="event-time">03:00 PM</div>
+            <p class="event-venue"></p>
+            <a
+              class="event-btn"
+              href="https://maps.app.goo.gl/x5iBgDS8J6jaHjDQA"
+              target="_blank"
+              rel="noreferrer"
+              >Get Directions</a
+            >
+            <!-- Replace date/time/venue and map link -->
+          </article>
+          <article class="event-card" data-animate="fade-up" data-delay="120">
+            <h3>Mehndi / DJ Night</h3>
+            <div class="event-date">05 February 2026</div>
+            <div class="event-time">04:00 PM</div>
+            <p class="event-venue"></p>
+            <a
+              class="event-btn"
+              href="https://maps.app.goo.gl/x5iBgDS8J6jaHjDQA"
+              target="_blank"
+              rel="noreferrer"
+              >Get Directions</a
+            >
+          </article>
+          <article class="event-card" data-animate="fade-up" data-delay="240">
+            <h3>Wedding</h3>
+            <div class="event-date">06 February 2026</div>
+            <div class="event-time">08:00 PM</div>
+            <p class="event-venue">Om Party Plot, Soldhara, Chikhli</p>
+            <a
+              class="event-btn"
+              href="https://maps.app.goo.gl/963aes9o5RTL7WzTA"
+              target="_blank"
+              rel="noreferrer"
+              >Get Directions</a
+            >
+          </article>
+        </div>
+      </section>
+
+      <section class="section portrait" data-animate="fade-up">
+        <div class="portrait-card" data-animate="zoom-in">
+          <img src="public/images/demain_prikit.jpeg" alt="Couple portrait" />
+          <!-- Replace couple.svg with a couple photo in public/images/ -->
+        </div>
+        <p class="quote">
+          “We’re overjoyed to begin this new chapter. Your presence and
+          blessings would make our day unforgettable.”
+        </p>
+        <p class="byline">— Priyanka &amp; Ankit</p>
+        <!-- Edit quote and names -->
+      </section>
+
+      <section class="section gallery" data-animate="fade-up">
+        <h2>Memories</h2>
+        <div class="slider" id="slider">
+          <button class="slider-btn prev" id="prevBtn" aria-label="Previous">
+            ‹
+          </button>
+          <div class="slides" id="slides">
+            <img src="public/images/boat.jpeg" alt="Gallery 1" />
+            <img src="public/images/pri12.jpeg" alt="Gallery 2" />
+            <img src="public/images/Martin_ga.jpeg" alt="Gallery 3" />
+            <img src="public/images/langdi2.jpeg" alt="Gallery 4" />
+            <img src="public/images/water.jpeg" alt="Gallery 5" />
+            <img src="public/images/temple.jpeg" alt="Gallery 6" />
+            <!-- Replace gallery images with your 5-6 photos in public/images/ -->
+          </div>
+          <button class="slider-btn next" id="nextBtn" aria-label="Next">
+            ›
+          </button>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>
+        Made with <span class="heart">♥</span> for Priyanka &amp; Ankit — by
+        Parth Tailor
+      </p>
+    </footer>
+
+    <button class="audio-toggle" id="audioToggle" aria-label="Toggle music">
+      ▶
+    </button>
+
+    <audio id="bgAudio" loop>
+      <source src="public/audio/terbin_cut.mp3" type="audio/mpeg" />
+      <!-- Replace song.mp3 with your background song in public/audio/ -->
+    </audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
